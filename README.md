@@ -53,3 +53,21 @@ Last 3 questions are your personal insights about the questiions and what I have
 Interesting coding practise based on the questions given, gives a clear insight of what you write on paper how it is done when being coded.
 
 Eye opening because I got to understand that, though I think I understood the result Databricks would see it in another way.
+
+# Exercise 5
+16 Query based questions focusing on NULL VALUES
+
+Wrote the codes and results tables to my understanding
+
+I used NULL-handling functions (IFNULL(), ISNULL(), COALESCE()
+
+# Exercise 6
+These exercises are twenty questions on SQL date functions
+
+ Every question has its own table and a real business scenario
+
+Supported my responses with Databricks as they showed that the ran succesfully
+
+Tables were also written as per output on Databricks
+
+
